@@ -23,7 +23,7 @@
 <header class="topbar">
   <div class="wrap bar">
     <a class="brand" href="#about" aria-label="Yangfu Li, home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges"><path fill="#182135" d="M5 6h2v2h2v2h7V8h2V6h2v5h1v2h1v8h-2v3h-2v2h2v3h-5v-5h-2v5H8v-3h-5v-2H1v-6h2v4h2v-2H4v-7h1z"/><path fill="#44526d" d="M6 13h2v4H6zM8 11h5v2H8z"/><path fill="#fffdf4" d="M9 15h2v3H9zm8 0h2v3h-2z"/><path fill="#3468ef" d="M6 21h13v2H6zm-3 2h5v2H3zM25 2h2v3h3v2h-3v3h-2V7h-3V5h3zM26 13h2v2h-2z"/></svg></a>
-    <nav aria-label="Main navigation" id="navigation"><a href="#about">About</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#service">Service</a><span class="track"></span></nav>
+    <nav aria-label="Main navigation" id="navigation"><a href="#about">About</a><a href="#experience">Experience</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#service">Service</a><span class="track"></span></nav>
     <div class="tools js">
       <button class="find-trigger" type="button" aria-label="Search site" aria-haspopup="dialog" aria-keyshortcuts="Control+k Meta+k" title="Search site"><svg class="icon search" aria-hidden="true"><use href="#i-search"/></svg><kbd>⌘ K</kbd></button>
       <i></i>
@@ -61,6 +61,45 @@
       <div class="hud" hidden><span class="score" aria-hidden="true"></span><button class="stop" aria-label="End game"><svg class="icon x" aria-hidden="true"><use href="#i-x"/></svg></button></div>
       <span id="howto" class="sr-only">Catch eight stars with the cat. Use Space, the up key or tap to jump. Press P to pause or Escape to exit.</span>
       <span class="sr-only" role="status"></span>
+    </div>
+  </section>
+  <section id="experience" aria-labelledby="exp-heading">
+    <div class="section-title"><h2 id="exp-heading">Experience</h2>
+      <div class="segments js" role="group" aria-label="Experience type">
+        <button data-exp="industry" aria-pressed="true">Industry</button><button data-exp="education" aria-pressed="false">Education</button>
+      </div>
+    </div>
+    <div id="industry">
+      <article id="tencent" class="exp">
+        <div class="exp-logo"><img alt="" src="picture/hy.png" loading="lazy" width="48" height="48"></div>
+        <div><div class="exp-title"><h3>Tencent <span>Hunyuan, LLM Department (T4)</span></h3><p>May 2026 – Present</p></div>
+          <p>Research Intern, <a href="https://join.qq.com/qingyun.html">Project UP 青云计划</a>, Shanghai</p>
+          <p>Advised by <a href="https://scholar.google.com.hk/citations?user=BnSQUocAAAAJ&amp;hl=zh-CN">Bert Zhang</a> and <a href="https://scholar.google.com.hk/citations?user=OsP7JHAAAAAJ&amp;hl=zh-CN&amp;oi=ao">Bryan Tian</a>.</p>
+          <p class="contribution">Core contributor to <a href="https://hy.tencent.ai/research/hy4-flash">Hy4-Flash</a> and <a href="https://hy.tencent.ai/research/hy4">Hy4</a> (2026), working on visual reasoning and multimodal post-training.</p>
+        </div>
+      </article>
+      <article id="ant" class="exp">
+        <div class="exp-logo"><img alt="" src="picture/bailing.png" loading="lazy" width="48" height="48"></div>
+        <div><div class="exp-title"><h3>Ant Group <span>Ant Ling, Ming Team</span></h3><p>Oct 2025 – May 2026</p></div>
+          <p>Research Intern, <a href="https://talent.antgroup.com/ant-star">Plan A 蚂蚁星</a>, Shanghai</p>
+          <p>Advised by <a href="https://scholar.google.com/citations?user=A9D-disAAAAJ&amp;hl=zh-CN&amp;oi=ao">Ziyuan Huang</a> and Dandan Zheng.</p>
+          <p class="contribution">At Inclusion AI, I worked on the reward model and prompt enhancer for <a href="https://huggingface.co/inclusionAI/Ming-Image-0.1-Design">Ming-Image-0.1-Design</a> and interleaved pretraining data for <a href="https://huggingface.co/inclusionAI/Ming-flash-omni-2.0">Ming-Flash-Omni 2.0</a> (2026).</p>
+        </div>
+      </article>
+    </div>
+    <div id="education">
+      <article class="exp" id="ecnu">
+        <div class="exp-logo"><img alt="" src="picture/school/ecnu.svg" loading="lazy" width="48" height="48"></div>
+        <div><div class="exp-title"><h3><a href="https://www.ecnu.edu.cn/">East China Normal University</a></h3><p>Sep 2024 – Jun 2028 (expected)</p></div>
+          <p>Ph.D. in Information and Communication Engineering, Shanghai</p>
+          <p>I study large vision-language models and unified multimodal models with <a href="https://scholar.google.com/citations?user=A_H0V4AAAAJ&amp;hl=zh-CN">Prof. Yue Lyu</a>.</p>
+        </div>
+      </article>
+      <article class="exp" id="fzu">
+        <div class="exp-logo"><img alt="" src="picture/school/fzu.svg" loading="lazy" width="48" height="48"></div><div><div class="exp-title"><h3>Fuzhou University</h3><p>Prev.</p></div>
+          <p>B.Eng. in Electronic Engineering</p><p>I worked on pattern recognition, including optical character recognition and automatic speech recognition.</p>
+        </div>
+      </article>
     </div>
   </section>
   <section id="news" aria-labelledby="news-heading">
@@ -282,45 +321,6 @@
     <div class="end-pubs">
       <span>* Equal contribution</span>
       <button class="text-button js" id="all-pubs">View all 14 publications<svg class="icon down" aria-hidden="true"><use href="#i-down"/></svg></button>
-    </div>
-  </section>
-  <section id="experience" aria-labelledby="exp-heading">
-    <div class="section-title"><h2 id="exp-heading">Experience</h2>
-      <div class="segments js" role="group" aria-label="Experience type">
-        <button data-exp="industry" aria-pressed="true">Industry</button><button data-exp="education" aria-pressed="false">Education</button>
-      </div>
-    </div>
-    <div id="industry">
-      <article id="tencent" class="exp">
-        <div class="exp-logo"><img alt="" src="picture/hy.png" loading="lazy" width="48" height="48"></div>
-        <div><div class="exp-title"><h3>Tencent <span>Hunyuan, LLM Department (T4)</span></h3><p>May 2026 – Present</p></div>
-          <p>Research Intern, <a href="https://join.qq.com/qingyun.html">Project UP 青云计划</a>, Shanghai</p>
-          <p>Advised by <a href="https://scholar.google.com.hk/citations?user=BnSQUocAAAAJ&amp;hl=zh-CN">Bert Zhang</a> and <a href="https://scholar.google.com.hk/citations?user=OsP7JHAAAAAJ&amp;hl=zh-CN&amp;oi=ao">Bryan Tian</a>.</p>
-          <p class="contribution">Core contributor to <a href="https://hy.tencent.ai/research/hy4-flash">Hy4-Flash</a> and <a href="https://hy.tencent.ai/research/hy4">Hy4</a> (2026), working on visual reasoning and multimodal post-training.</p>
-        </div>
-      </article>
-      <article id="ant" class="exp">
-        <div class="exp-logo"><img alt="" src="picture/bailing.png" loading="lazy" width="48" height="48"></div>
-        <div><div class="exp-title"><h3>Ant Group <span>Ant Ling, Ming Team</span></h3><p>Oct 2025 – May 2026</p></div>
-          <p>Research Intern, <a href="https://talent.antgroup.com/ant-star">Plan A 蚂蚁星</a>, Shanghai</p>
-          <p>Advised by <a href="https://scholar.google.com/citations?user=A9D-disAAAAJ&amp;hl=zh-CN&amp;oi=ao">Ziyuan Huang</a> and Dandan Zheng.</p>
-          <p class="contribution">At Inclusion AI, I worked on the reward model and prompt enhancer for <a href="https://huggingface.co/inclusionAI/Ming-Image-0.1-Design">Ming-Image-0.1-Design</a> and interleaved pretraining data for <a href="https://huggingface.co/inclusionAI/Ming-flash-omni-2.0">Ming-Flash-Omni 2.0</a> (2026).</p>
-        </div>
-      </article>
-    </div>
-    <div id="education">
-      <article class="exp" id="ecnu">
-        <div class="exp-logo"><img alt="" src="picture/school/ecnu.svg" loading="lazy" width="48" height="48"></div>
-        <div><div class="exp-title"><h3><a href="https://www.ecnu.edu.cn/">East China Normal University</a></h3><p>Sep 2024 – Jun 2028 (expected)</p></div>
-          <p>Ph.D. in Information and Communication Engineering, Shanghai</p>
-          <p>I study large vision-language models and unified multimodal models with <a href="https://scholar.google.com/citations?user=A_H0V4AAAAJ&amp;hl=zh-CN">Prof. Yue Lyu</a>.</p>
-        </div>
-      </article>
-      <article class="exp" id="fzu">
-        <div class="exp-logo"><img alt="" src="picture/school/fzu.svg" loading="lazy" width="48" height="48"></div><div><div class="exp-title"><h3>Fuzhou University</h3><p>Prev.</p></div>
-          <p>B.Eng. in Electronic Engineering</p><p>I worked on pattern recognition, including optical character recognition and automatic speech recognition.</p>
-        </div>
-      </article>
     </div>
   </section>
   <section id="service" aria-labelledby="service-heading">
